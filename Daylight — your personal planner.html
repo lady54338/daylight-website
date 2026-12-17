@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<!-- saved from url=(0118)file:///C:/Users/rut/AppData/Local/Temp/53df625c-2e8c-4924-ac9a-23afe6f706c2_Daylight-Planner.zip.6c2/index.html#tasks -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>Daylight — your personal planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./Daylight — your personal planner_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="file:///C:/Users/rut/AppData/Local/Temp/53df625c-2e8c-4924-ac9a-23afe6f706c2_Daylight-Planner.zip.6c2/styles.css">
+  <script src="file:///C:/Users/rut/AppData/Local/Temp/53df625c-2e8c-4924-ac9a-23afe6f706c2_Daylight-Planner.zip.6c2/app.js" defer=""></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="file:///C:/Users/rut/AppData/Local/Temp/53df625c-2e8c-4924-ac9a-23afe6f706c2_Daylight-Planner.zip.6c2/index.html#overview" aria-label="Daylight home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>daylight<span class="brand-period">.</span></span>
+      </a>
+
+      <div class="sidebar-label">YOUR SPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="file:///C:/Users/rut/AppData/Local/Temp/53df625c-2e8c-4924-ac9a-23afe6f706c2_Daylight-Planner.zip.6c2/index.html#overview"><span class="nav-icon">⌂</span>Overview</a>
+        <a class="nav-link" href="file:///C:/Users/rut/AppData/Local/Temp/53df625c-2e8c-4924-ac9a-23afe6f706c2_Daylight-Planner.zip.6c2/index.html#tasks"><span class="nav-icon">✓</span>My tasks<span class="nav-count" id="nav-task-count">0</span></a>
+        <a class="nav-link" href="file:///C:/Users/rut/AppData/Local/Temp/53df625c-2e8c-4924-ac9a-23afe6f706c2_Daylight-Planner.zip.6c2/index.html#timetable"><span class="nav-icon">▦</span>Study timetable</a>
+        <a class="nav-link" href="file:///C:/Users/rut/AppData/Local/Temp/53df625c-2e8c-4924-ac9a-23afe6f706c2_Daylight-Planner.zip.6c2/index.html#goals"><span class="nav-icon">◎</span>My goals</a>
+        <a class="nav-link" href="file:///C:/Users/rut/AppData/Local/Temp/53df625c-2e8c-4924-ac9a-23afe6f706c2_Daylight-Planner.zip.6c2/index.html#notes"><span class="nav-icon">▤</span>Daily notes</a>
+        <a class="nav-link" href="file:///C:/Users/rut/AppData/Local/Temp/53df625c-2e8c-4924-ac9a-23afe6f706c2_Daylight-Planner.zip.6c2/index.html#reminders"><span class="nav-icon">♧</span>Reminders<span class="nav-dot" id="nav-reminder-dot" hidden=""></span></a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="sidebar-tip">
+          <span class="tip-sparkle">✦</span>
+          <p>Small steps add up to big things.</p>
+          <span class="tip-caption">You’re doing better than you think.</span>
+        </div>
+        <button class="profile-button" type="button" aria-label="Your profile">
+          <span class="avatar">S</span>
+          <span class="profile-copy"><strong>Student</strong><small>My planner</small></span>
+          <span class="profile-menu" aria-hidden="true">···</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <header class="topbar">
+        <div class="breadcrumb">My planner <span>/</span> <strong>Overview</strong></div>
+        <div class="topbar-actions">
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">☾</button>
+          <button class="today-chip" id="today-chip" type="button"><span>◷</span><span id="topbar-date"></span></button>
+          <button class="avatar avatar-small" type="button" aria-label="Your profile">S</button>
+        </div>
+      </header>
+
+      <div class="page-content">
+        <section class="welcome-row">
+          <div>
+            <p class="eyebrow" id="welcome-date"></p>
+            <h1 id="greeting">Make today count<span class="heading-dot">.</span></h1>
+            <p class="welcome-subtitle">A little progress each day adds up to something wonderful.</p>
+          </div>
+          <button class="button button-primary" id="quick-add-task" type="button"><span aria-hidden="true">＋</span> Add a task</button>
+        </section>
+
+        <section class="stats-grid" aria-label="Your progress at a glance">
+          <article class="stat-card stat-lavender">
+            <div class="stat-top"><span class="stat-icon">✓</span><span class="stat-label">Tasks for today</span><span class="stat-trend">TODAY</span></div>
+            <div class="stat-value"><span id="stat-tasks">0</span><span class="stat-unit">tasks</span></div>
+            <div class="stat-foot"><span class="mini-progress"><i id="task-progress-bar"></i></span><span id="task-progress-text">You’ve got this</span></div>
+          </article>
+          <article class="stat-card stat-mint">
+            <div class="stat-top"><span class="stat-icon">◷</span><span class="stat-label">Study time</span><span class="stat-trend">TODAY</span></div>
+            <div class="stat-value"><span id="stat-study">0</span><span class="stat-unit">mins planned</span></div>
+            <div class="stat-foot"><span class="stat-foot-icon">✦</span><span>Every minute matters</span></div>
+          </article>
+          <article class="stat-card stat-peach">
+            <div class="stat-top"><span class="stat-icon">◎</span><span class="stat-label">Active goals</span><span class="stat-trend">IN PROGRESS</span></div>
+            <div class="stat-value"><span id="stat-goals">0</span><span class="stat-unit">goals</span></div>
+            <div class="stat-foot"><span class="stat-foot-icon">↗</span><span id="goal-progress-text">Dream big, start small</span></div>
+          </article>
+        </section>
+
+        <section class="weekly-progress panel" aria-label="Weekly progress statistics">
+          <div class="panel-heading">
+            <div><p class="eyebrow">KEEP YOUR MOMENTUM</p><h2>Weekly progress</h2></div>
+            <span class="week-range" id="progress-week-range"></span>
+          </div>
+          <div class="weekly-progress-content">
+            <article class="weekly-stat">
+              <span class="weekly-stat-icon weekly-task-icon">✓</span>
+              <div><span class="weekly-stat-label">Tasks completed</span><strong id="weekly-task-stat">0 / 0</strong><span class="weekly-stat-caption" id="weekly-task-caption">Tasks due this week</span></div>
+              <div class="weekly-progress-track"><i id="weekly-task-progress"></i></div>
+            </article>
+            <article class="weekly-stat">
+              <span class="weekly-stat-icon weekly-study-icon">◷</span>
+              <div><span class="weekly-stat-label">Study time</span><strong id="weekly-study-stat">0 min</strong><span class="weekly-stat-caption" id="weekly-study-caption">Planned this week</span></div>
+              <div class="weekly-progress-track study-track"><i id="weekly-study-progress"></i></div>
+            </article>
+            <div class="weekly-chart-wrap">
+              <div class="weekly-chart-heading"><span>Completed tasks by day</span><span class="chart-legend"><i></i>Tasks</span></div>
+              <div class="weekly-chart" id="weekly-chart"></div>
+            </div>
+          </div>
+        </section>
+
+        <div class="dashboard-grid">
+          <section class="panel task-panel" id="tasks">
+            <div class="panel-heading">
+              <div><p class="eyebrow">YOUR DAY, YOUR PACE</p><h2>Today’s tasks <span class="heading-count" id="today-task-count">0</span></h2></div>
+              <button class="text-button" type="button" data-focus="task-title">＋ New task</button>
+            </div>
+            <form class="quick-form" id="task-form">
+              <label class="sr-only" for="task-title">What do you need to do?</label>
+              <input id="task-title" name="title" type="text" placeholder="What do you need to get done?" maxlength="100" required="">
+              <select id="task-priority" name="priority" aria-label="Task priority">
+                <option value="medium">Medium</option><option value="high">High</option><option value="low">Low</option>
+              </select>
+              <input id="task-date" name="date" type="date" aria-label="Task due date" required="">
+              <button class="icon-button add-button form-submit" id="task-submit" type="submit">Add task</button>
+              <button class="form-cancel" id="task-cancel-edit" type="button" hidden="">Cancel</button>
+            </form>
+            <div class="task-list" id="today-task-list"></div>
+            <a href="file:///C:/Users/rut/AppData/Local/Temp/53df625c-2e8c-4924-ac9a-23afe6f706c2_Daylight-Planner.zip.6c2/index.html#tasks-all" class="panel-footer-link">See all tasks <span>→</span></a>
+          </section>
+
+          <section class="panel schedule-panel" id="timetable">
+            <div class="panel-heading">
+              <div><p class="eyebrow">MAKE ROOM TO LEARN</p><h2>Study timetable</h2></div>
+              <button class="icon-button subtle-button" type="button" data-focus="study-subject" aria-label="Add study session">＋</button>
+            </div>
+            <div class="today-label"><span class="today-dot"></span><span id="schedule-day-name">Today</span><span class="today-date" id="schedule-day-date"></span></div>
+            <div class="schedule-list" id="today-schedule-list"></div>
+            <form class="study-form" id="study-form">
+              <label class="sr-only" for="study-subject">Subject or study session</label>
+              <input id="study-subject" name="subject" type="text" placeholder="Add a study session…" maxlength="60" required="">
+              <input id="study-date" name="date" type="date" aria-label="Session date" required="">
+              <input name="time" type="time" aria-label="Session start time" required="">
+              <input name="duration" type="number" min="15" max="480" step="15" value="60" aria-label="Session duration in minutes" required="">
+              <button class="icon-button add-button form-submit" id="study-submit" type="submit">Add</button>
+              <button class="form-cancel" id="study-cancel-edit" type="button" hidden="">Cancel</button>
+            </form>
+            <a class="panel-footer-link" href="file:///C:/Users/rut/AppData/Local/Temp/53df625c-2e8c-4924-ac9a-23afe6f706c2_Daylight-Planner.zip.6c2/index.html#timetable-week">View weekly timetable <span>→</span></a>
+          </section>
+
+          <section class="panel goals-panel" id="goals">
+            <div class="panel-heading">
+              <div><p class="eyebrow">ONE STEP AT A TIME</p><h2>My goals</h2></div>
+              <button class="icon-button subtle-button" type="button" data-focus="goal-title" aria-label="Add a goal">＋</button>
+            </div>
+            <form class="inline-add-form" id="goal-form">
+              <label class="sr-only" for="goal-title">Add a personal goal</label>
+              <input id="goal-title" name="title" type="text" placeholder="What would you like to achieve?" maxlength="80" required="">
+              <input name="target" type="number" min="1" max="999" value="10" aria-label="Goal target" title="Target number of steps">
+              <button class="icon-button add-button form-submit" id="goal-submit" type="submit">Add</button>
+              <button class="form-cancel" id="goal-cancel-edit" type="button" hidden="">Cancel</button>
+            </form>
+            <div class="goal-list" id="goal-list"></div>
+          </section>
+
+          <section class="panel notes-panel" id="notes">
+            <div class="panel-heading">
+              <div><p class="eyebrow">A SPACE FOR YOUR THOUGHTS</p><h2>Daily notes</h2></div>
+              <div class="note-actions"><span class="save-status" id="note-status">Saved locally</span><button class="text-button note-clear-button" id="clear-note" type="button">Clear note</button></div>
+            </div>
+            <div class="note-date-row"><span class="note-calendar">▦</span><label for="note-date">Notes for</label><input id="note-date" type="date"></div>
+            <label class="sr-only" for="daily-note">Your daily notes</label>
+            <textarea id="daily-note" placeholder="What’s on your mind today? Capture an idea, reflect on your day, or just write a little…" maxlength="3000"></textarea>
+            <div class="note-bottom"><span>Make this space yours.</span><span id="note-character-count">0 / 3000</span></div>
+          </section>
+
+          <section class="panel reminder-panel" id="reminders">
+            <div class="panel-heading">
+              <div><p class="eyebrow">DON’T LET IT SLIP</p><h2>Reminders</h2></div>
+              <button class="notification-button" id="enable-notifications" type="button">♧ <span>Enable alerts</span></button>
+            </div>
+            <form class="reminder-form" id="reminder-form">
+              <label class="sr-only" for="reminder-title">Reminder</label>
+              <input id="reminder-title" name="title" type="text" placeholder="A little reminder…" maxlength="90" required="">
+              <input name="datetime" type="datetime-local" aria-label="Reminder date and time" required="">
+              <button class="icon-button add-button form-submit" id="reminder-submit" type="submit">Add</button>
+              <button class="form-cancel" id="reminder-cancel-edit" type="button" hidden="">Cancel</button>
+            </form>
+            <div class="reminder-list" id="reminder-list"></div>
+          </section>
+        </div>
+
+        <section class="panel weekly-panel" id="timetable-week">
+          <div class="panel-heading">
+            <div><p class="eyebrow">YOUR WEEK, AT A GLANCE</p><h2>This week’s study plan</h2></div>
+            <span class="week-range" id="week-range"></span>
+          </div>
+          <div class="week-grid" id="week-grid"></div>
+        </section>
+
+        <section class="panel all-tasks-panel" id="tasks-all">
+          <div class="panel-heading">
+            <div><p class="eyebrow">ALL THE LITTLE THINGS</p><h2>All tasks</h2></div>
+            <label class="filter-label" for="task-filter">Show
+              <select id="task-filter"><option value="open">To do</option><option value="all">Everything</option><option value="done">Completed</option></select>
+            </label>
+          </div>
+          <div class="all-task-list" id="all-task-list"></div>
+        </section>
+
+        <footer class="page-footer"><span class="footer-mark">✳</span> Made for your next little step. <span id="footer-year"></span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+
+</body></html>
